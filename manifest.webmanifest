@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "BIBLE CHALLENGE JÉSUS",
+  "short_name": "Bible Challenge",
+  "description": "Jeux et défis bibliques gratuits pour apprendre en s'amusant.",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f2f4f8",
+  "theme_color": "#101d3a",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
