@@ -1,17 +1,17 @@
-BIBLE CHALLENGE JÉSUS – VERSION 2 (BASE DE TRAVAIL)
+BIBLE CHALLENGE JÉSUS – VERSION 4
 
-Contenu :
-- Interface mobile responsive
-- Première banque de questions avec références et explications
-- Filtres par thème et niveau
-- Quiz à choix multiples et progression locale
-- Parcours « À la rencontre de Jésus »
-- Espaces Bible IA, Académie, croissance spirituelle et communauté
-- PWA avec cache hors connexion
+Nouveautés :
+- Guide de questions bibliques simples intégré à Bible IA.
+- Suggestions de questions pour débutants.
+- Réponses préparées avec références bibliques.
+- Bouton « Je ne comprends pas » pour reformuler plus simplement.
+- Conversation locale et fonctionnement hors connexion pour le guide intégré.
+- Certificats de progression et banque de quiz conservés.
 
-IMPORTANT :
-Cette version est une base de travail installable comme application web (PWA) après publication HTTPS.
-Les services IA (analyse réelle de photo/PDF, résumés générés et création d'illustrations), comptes, duels, tournois et synchronisation multi-appareils ne sont pas encore connectés. Ils nécessitent un serveur et des services sécurisés.
-La banque de questions est une première base éditoriale : elle doit être relue et enrichie avant diffusion publique.
-Ne jamais placer de clé API secrète dans les fichiers du navigateur.
-Pour mise à jour GitHub : remplacer les anciens fichiers par ceux de cette archive à la racine du dépôt.
+LIMITES IMPORTANTES :
+Le guide de questions est une base éditoriale limitée, pas un moteur d'IA générative. Il répond aux thèmes prévus dans son petit répertoire et indique ses limites lorsqu'une question n'est pas reconnue.
+L'IA conversationnelle libre, l'analyse automatique des photos/PDF, les résumés personnalisés et la création d'illustrations ne sont pas encore connectés. Ils nécessitent un serveur sécurisé et un fournisseur IA. Ne jamais publier une clé API dans GitHub ou dans le code du navigateur.
+
+Mise à jour GitHub : téléverser les six fichiers de cette archive à la racine du dépôt, en remplaçant les fichiers portant le même nom. Vérifier que le fichier s'appelle exactement icon.svg. Puis attendre la réussite de GitHub Pages et actualiser l'application.
+
+CERTIFICAT : format A4 paysage (297 × 210 mm), cadre ivoire et or, verset 1 Timothée 4:12, encouragement, identité du fondateur et emplacement réservé à sa signature manuscrite. La signature pourra être ajoutée ultérieurement sans modifier le reste du design.
