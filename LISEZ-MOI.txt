@@ -1,17 +1,9 @@
-BIBLE CHALLENGE JÉSUS – VERSION 4
+BIBLE CHALLENGE JÉSUS – VERSION 4 AVEC SIGNATURE
 
-Nouveautés :
-- Guide de questions bibliques simples intégré à Bible IA.
-- Suggestions de questions pour débutants.
-- Réponses préparées avec références bibliques.
-- Bouton « Je ne comprends pas » pour reformuler plus simplement.
-- Conversation locale et fonctionnement hors connexion pour le guide intégré.
-- Certificats de progression et banque de quiz conservés.
+Cette archive conserve les fonctionnalités de la version 4 et intègre la signature manuscrite du fondateur sur les certificats.
 
-LIMITES IMPORTANTES :
-Le guide de questions est une base éditoriale limitée, pas un moteur d'IA générative. Il répond aux thèmes prévus dans son petit répertoire et indique ses limites lorsqu'une question n'est pas reconnue.
-L'IA conversationnelle libre, l'analyse automatique des photos/PDF, les résumés personnalisés et la création d'illustrations ne sont pas encore connectés. Ils nécessitent un serveur sécurisé et un fournisseur IA. Ne jamais publier une clé API dans GitHub ou dans le code du navigateur.
+CERTIFICAT : format A4 paysage (297 × 210 mm), décor ivoire et or, verset 1 Timothée 4:12, encouragement, nom du participant, niveau, résultat, date et numéro unique. La signature manuscrite de GONZIE KEPLOUABE ALEXIS est intégrée au bas du certificat.
 
-Mise à jour GitHub : téléverser les six fichiers de cette archive à la racine du dépôt, en remplaçant les fichiers portant le même nom. Vérifier que le fichier s'appelle exactement icon.svg. Puis attendre la réussite de GitHub Pages et actualiser l'application.
+Mise à jour GitHub : téléverser les fichiers de cette archive à la racine du dépôt, en remplaçant les fichiers portant le même nom. Ajouter également signature-fondateur.png. Vérifier que tous les fichiers sont à la racine, puis attendre la réussite de GitHub Pages et actualiser l'application. Le nom du fichier doit rester exactement signature-fondateur.png.
 
-CERTIFICAT : format A4 paysage (297 × 210 mm), cadre ivoire et or, verset 1 Timothée 4:12, encouragement, identité du fondateur et emplacement réservé à sa signature manuscrite. La signature pourra être ajoutée ultérieurement sans modifier le reste du design.
+Le certificat est une attestation de progression délivrée par la plateforme BIBLE CHALLENGE JÉSUS ; il ne constitue pas un diplôme scolaire ni une qualification officiellement reconnue.
