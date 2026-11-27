@@ -1,111 +1,120 @@
 <!doctype html>
-<html lang="fr">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#101d3a">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
-<title>BIBLE CHALLENGE JÉSUS — Version enrichie</title>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101b36"><link rel="manifest" href="manifest.webmanifest"><title>BIBLE CHALLENGE JÉSUS</title>
 <style>
-:root{--navy:#101d3a;--navy2:#263c68;--gold:#e8b84f;--cream:#fffaf0;--ink:#17233d;--muted:#68748a;--green:#18734b}
-*{box-sizing:border-box}body{margin:0;background:#f2f4f8;color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
-header{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;padding:22px 17px 28px;border-radius:0 0 28px 28px}
-.top,main,.hero{max-width:980px;margin:auto}.top{display:flex;justify-content:space-between;align-items:center;gap:10px}.brand{font-weight:900;letter-spacing:.4px}.badge{font-size:11px;border:1px solid #ffffff66;border-radius:20px;padding:7px 10px;color:#ffe5a4}
-.hero{padding-top:26px}.hero small{color:#f5d58d;text-transform:uppercase;letter-spacing:1.7px;font-weight:800}.hero h1{font-size:clamp(30px,6vw,46px);line-height:1.05;margin:9px 0}.hero p{color:#e1e7f2;max-width:580px}.btn{border:0;border-radius:12px;padding:12px 16px;font-weight:800;cursor:pointer}.gold{background:var(--gold);color:#17233d}.dark{background:var(--navy);color:white}.light{background:#eef1f6;color:var(--ink)}
-main{padding:20px 15px 40px}.section{display:flex;justify-content:space-between;align-items:center;margin:23px 0 12px;gap:10px}.section h2{font-size:20px;margin:0}.section span,.muted{color:var(--muted);font-size:12px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.card,.tile,.panel{background:white;border-radius:17px;padding:15px;box-shadow:0 5px 20px #17233d0a}.card b{display:block;font-size:22px;color:var(--navy)}.card small{color:var(--muted);font-size:12px}
-.games{display:grid;grid-template-columns:repeat(2,1fr);gap:11px}.tile{border:1px solid #e8ebf1;cursor:pointer;text-align:left;color:var(--ink)}.tile:active{transform:scale(.98)}.ico{font-size:26px}.tile h3{margin:7px 0 4px;font-size:15px}.tile p{margin:0;color:var(--muted);font-size:12px;line-height:1.4}
-.panel{margin-top:12px}.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.bar{height:8px;background:#edf0f5;border-radius:20px;overflow:hidden;margin-top:10px}.bar i{display:block;height:100%;width:0;background:var(--gold);transition:.25s}
-select,input{padding:10px;border:1px solid #dce2eb;border-radius:10px;background:white;font:inherit}.modal{position:fixed;inset:0;background:#09142dcc;display:none;align-items:center;justify-content:center;padding:15px;z-index:5}.box{background:#fff;border-radius:20px;padding:20px;max-width:540px;width:100%;max-height:90vh;overflow:auto}.box h2{margin:0 0 8px;color:var(--navy)}.answers{display:grid;gap:9px;margin:16px 0}.answer{padding:12px;border:1px solid #dfe4ec;border-radius:11px;background:#fff;text-align:left;cursor:pointer;font-weight:600}.answer:hover{border-color:var(--gold);background:var(--cream)}.answer:disabled{cursor:default}.feedback{min-height:38px;font-weight:700;line-height:1.4}.close{float:right;border:0;border-radius:9px;padding:7px 10px;cursor:pointer}.pill{display:inline-block;background:#fff4d7;color:#735313;padding:5px 9px;border-radius:20px;font-size:11px;font-weight:800}.leader{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid #edf0f5}.leader:last-child{border:0}
-footer{text-align:center;color:#7a8497;font-size:12px;padding:18px}
-@media(min-width:700px){.games{grid-template-columns:repeat(4,1fr)}.stats{max-width:620px}}
-</style>
-</head>
-<body>
-<header>
- <div class="top"><div class="brand">✦ BIBLE CHALLENGE JÉSUS</div><div class="badge">GRATUIT · SANS PUBLICITÉ</div></div>
- <div class="hero"><small>Apprendre · Jouer · Grandir dans la foi</small><h1>Connais-tu vraiment<br>la Bible ?</h1><p>Des défis bibliques pour apprendre en s'amusant, seul ou avec sa communauté.</p>
- <button class="btn gold" onclick="startQuiz()">Commencer un défi</button>
- <button class="btn light" onclick="document.getElementById('jeux').scrollIntoView({behavior:'smooth'})">Voir les jeux</button></div>
-</header>
+:root{--navy:#101b36;--navy2:#19294c;--gold:#e4bd62;--cream:#f7f5ef;--ink:#17233d;--muted:#667085;--white:#fff;--green:#237a57}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink)}
+header{background:linear-gradient(135deg,var(--navy),#243b66);color:white;padding:22px 18px 26px;border-radius:0 0 25px 25px}
+.brand{display:flex;align-items:center;gap:12px}.logo{width:48px;height:48px;border:1px solid var(--gold);border-radius:15px;display:grid;place-items:center;font-size:25px;color:var(--gold)}
+h1{font-size:19px;letter-spacing:.6px;margin:0}header p{margin:5px 0 0;color:#d8deeb;font-size:13px}
+.status{display:inline-flex;align-items:center;gap:7px;margin-top:18px;padding:7px 11px;border-radius:30px;background:#ffffff18;font-size:12px}
+.dot{width:8px;height:8px;border-radius:50%;background:#62d59c}
+main{max-width:850px;margin:auto;padding:18px 15px 90px}.welcome{margin:8px 0 18px}.welcome h2{font-size:23px;margin:0 0 5px}.welcome p{margin:0;color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card{background:white;border:1px solid #ece9e0;border-radius:17px;padding:16px;box-shadow:0 5px 16px #18233a08;text-align:left;cursor:pointer;color:inherit}.card .ico{font-size:25px}.card h3{font-size:15px;margin:9px 0 4px}.card p{font-size:12px;color:var(--muted);margin:0;line-height:1.45}
+.section{margin-top:24px}.section h2{font-size:18px;margin:0 0 11px}.wide{grid-column:1/-1;background:var(--navy);color:white}.wide p{color:#d6dced}.wide .tag{color:var(--gold)}
+button{font:inherit}.primary{background:var(--gold);color:#1d2941;border:0;border-radius:12px;padding:12px 16px;font-weight:700;cursor:pointer}.secondary{background:white;border:1px solid #d9dce4;border-radius:12px;padding:11px 14px;cursor:pointer;color:var(--ink)}
+.panel{background:white;border:1px solid #ece9e0;border-radius:18px;padding:18px;margin-top:15px}.hidden{display:none!important}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.label{font-size:12px;color:var(--muted);margin-bottom:6px}.select{padding:10px;border:1px solid #d8dce5;border-radius:10px;background:white}
+.question{font-size:20px;line-height:1.35;font-weight:750;margin:13px 0 18px}.answer{display:block;width:100%;text-align:left;background:#fff;border:1px solid #dfe3eb;border-radius:12px;padding:13px;margin:8px 0;cursor:pointer}.answer:disabled{cursor:default}.good{border-color:#4aa47c;background:#effaf4}.bad{border-color:#d87878;background:#fff4f4}
+.feedback{padding:13px;border-radius:12px;background:#f4f6fa;margin-top:12px;font-size:14px;line-height:1.5}.muted{color:var(--muted);font-size:13px}.progress{height:7px;background:#e9edf3;border-radius:20px;overflow:hidden}.progress span{display:block;height:100%;background:var(--gold);width:0}
+input,textarea{width:100%;border:1px solid #d8dce5;border-radius:11px;padding:12px;font:inherit;background:white}textarea{min-height:100px;resize:vertical}
+nav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #e8e8e8;display:flex;justify-content:space-around;padding:9px 4px calc(9px + env(safe-area-inset-bottom));z-index:5}nav button{border:0;background:none;color:#596274;font-size:11px;display:grid;gap:3px;justify-items:center}nav b{font-size:19px}
+.listitem{padding:12px 0;border-bottom:1px solid #edf0f4}.listitem:last-child{border:0}
+.certgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}.certcard{border:1px solid #e7e2d5;border-radius:15px;padding:15px;background:#fff}.certcard h3{margin:6px 0}.certcard p{font-size:13px;color:var(--muted);min-height:38px}.certbadge{font-size:28px}
+@media(min-width:650px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.wide{grid-column:span 2}}
+</style></head><body>
+<header><div class="brand"><div class="logo">✝</div><div><h1>BIBLE CHALLENGE JÉSUS</h1><p>Apprendre la Parole • Découvrir Jésus • Grandir dans la foi</p></div></div><div class="status"><span class="dot"></span><span id="network">Vérification de la connexion…</span></div></header>
 <main>
- <div class="section"><h2>Mon espace</h2><span>Progression enregistrée sur cet appareil</span></div>
- <div class="stats">
-  <div class="card"><b id="score">0</b><small>Points gagnés</small></div>
-  <div class="card"><b id="success">0</b><small>Bonnes réponses</small></div>
-  <div class="card"><b id="level">Débutant</b><small>Mon niveau</small></div>
- </div>
- <div class="section" id="jeux"><h2>Choisis ton défi</h2><span>4 jeux disponibles</span></div>
- <div class="games">
-  <button class="tile" onclick="startQuiz()"><div class="ico">📖</div><h3>Quiz biblique</h3><p>Questions à choix multiples sur la Bible.</p></button>
-  <button class="tile" onclick="startWho()"><div class="ico">🕵️</div><h3>Qui suis-je ?</h3><p>Retrouve les personnages grâce aux indices.</p></button>
-  <button class="tile" onclick="startVerse()"><div class="ico">✍️</div><h3>Complète le verset</h3><p>Retrouve le mot manquant.</p></button>
-  <button class="tile" onclick="startRiddle()"><div class="ico">💡</div><h3>Énigmes bibliques</h3><p>Réfléchis et découvre la réponse.</p></button>
- </div>
- <div class="section"><h2>Choisir la difficulté</h2></div>
- <div class="panel row"><div><b>Ton niveau de jeu</b><div class="muted">La difficulté adapte les questions proposées.</div></div>
- <select id="difficulty" onchange="saveDifficulty()"><option>Débutant</option><option>Intermédiaire</option><option>Avancé</option></select></div>
- <div class="section"><h2>Mon classement local</h2><span>Sur cet appareil</span></div>
- <div class="panel"><div class="row"><b>🏆 Mes résultats</b><button class="btn light" onclick="resetProgress()">Réinitialiser</button></div><div id="ranking" class="muted" style="margin-top:10px">Joue à un défi pour commencer ton classement.</div></div>
- <div class="section"><h2>Défi du jour</h2><span>À toi de jouer</span></div>
- <div class="panel"><b>🌟 Un pas de plus dans la Parole</b><p class="muted">Réponds à une question aujourd'hui et fais progresser ton score.</p><div class="bar"><i id="progress"></i></div></div>
- <div class="section"><h2>Prochaines évolutions</h2></div>
- <div class="panel"><b>⛪ Défis entre églises et communautés</b><p class="muted">Les duels en ligne, tournois, comptes d'églises et classements partagés seront développés dans une prochaine étape. Les scores de cette maquette sont enregistrés uniquement sur cet appareil.</p></div>
+<section id="home">
+<div class="welcome"><h2>Bienvenue dans ton espace biblique</h2><p>Un lieu pour apprendre, comprendre les Écritures et avancer à ton rythme.</p></div>
+<div class="grid">
+<button class="card" onclick="show('games')"><div class="ico">🎮</div><h3>Jeux bibliques</h3><p>Quiz par thèmes et niveaux, avec explications et références.</p></button>
+<button class="card" onclick="show('jesus')"><div class="ico">✝️</div><h3>À la rencontre de Jésus</h3><p>Un parcours libre pour découvrir l'Évangile et le salut.</p></button>
+<button class="card" onclick="show('bibleia')"><div class="ico">🤖</div><h3>Bible IA</h3><p>Résumer, expliquer, analyser une photo ou un PDF.</p></button>
+<button class="card" onclick="show('academy')"><div class="ico">📖</div><h3>Académie biblique</h3><p>Études, méditations et parcours d'apprentissage.</p></button>
+<button class="card" onclick="show('growth')"><div class="ico">🙏</div><h3>Ma croissance spirituelle</h3><p>Lecture, prière et progression personnelle.</p></button>
+<button class="card" onclick="show('community')"><div class="ico">🏆</div><h3>Communauté</h3><p>Préparation de l'espace groupes et tournois en ligne.</p></button>
+<button class="card" onclick="show('certificates')"><div class="ico">🎓</div><h3>Mes certificats</h3><p>Évalue tes connaissances et valorise ta progression biblique.</p></button>
+</div>
+<div class="section"><h2>Ta progression</h2><div class="panel"><div class="row" style="justify-content:space-between"><b id="score">0 point</b><span class="muted" id="answered">0 réponse</span></div><div class="progress" style="margin:12px 0"><span id="progress"></span></div><p class="muted">Tes résultats sont enregistrés sur cet appareil. La synchronisation en ligne sera activée avec le serveur.</p></div></div>
+</section>
+<section id="games" class="hidden">
+<div class="row"><button class="secondary" onclick="show('home')">← Accueil</button><h2>Jeux bibliques</h2></div>
+<div class="panel"><div class="row"><label>Thème<br><select id="theme" class="select"><option value="Tous">Tous les thèmes</option></select></label><label>Niveau<br><select id="level" class="select"><option>Tous</option><option>Débutant</option><option>Intermédiaire</option><option>Avancé</option></select></label></div><p class="muted" id="bankCount"></p><button class="primary" onclick="startQuiz()">Commencer un quiz</button></div>
+<div id="quiz" class="panel hidden"><div class="row" style="justify-content:space-between"><span class="muted" id="qcount"></span><span class="muted" id="qtheme"></span></div><div class="question" id="qtext"></div><div id="answers"></div><div id="feedback" class="feedback hidden"></div><div class="row" style="justify-content:space-between;margin-top:14px"><span class="muted" id="qscore"></span><button class="primary hidden" id="next" onclick="nextQuestion()">Question suivante</button></div></div>
+</section>
+<section id="jesus" class="hidden">
+<div class="row"><button class="secondary" onclick="show('home')">← Accueil</button><h2>À la rencontre de Jésus</h2></div>
+<div class="panel"><p><b>Un parcours pour découvrir Jésus-Christ, sans pression.</b></p><p class="muted">Lis chaque étape, médite les passages et avance librement. Tu peux poser tes questions à un responsable chrétien de confiance.</p>
+<div id="journey"></div><div class="feedback"><b>Une décision personnelle</b><p>Souhaites-tu recevoir Jésus-Christ, en apprendre davantage ou simplement poursuivre ta découverte ? Tu es libre de prendre le temps nécessaire.</p><button class="secondary" onclick="saveDecision('Je souhaite recevoir Jésus-Christ')">Je souhaite recevoir Jésus-Christ</button> <button class="secondary" onclick="saveDecision('Je souhaite en apprendre davantage')">En apprendre davantage</button> <button class="secondary" onclick="saveDecision('Je poursuis ma découverte')">Poursuivre ma découverte</button><p id="decision" class="muted"></p></div></div>
+</section>
+<section id="bibleia" class="hidden">
+<div class="row"><button class="secondary" onclick="show('home')">← Accueil</button><h2>Bible IA</h2></div>
+<div class="panel"><div class="label">Que souhaites-tu étudier ?</div><textarea id="passage" placeholder="Colle ici un passage biblique, une référence ou le texte d'un enseignement…"></textarea><div class="row" style="margin-top:10px"><button class="secondary" onclick="document.getElementById('photo').click()">📷 Photographier une page</button><button class="secondary" onclick="document.getElementById('pdf').click()">📄 Importer un PDF</button></div><input id="photo" type="file" accept="image/*" capture="environment" class="hidden"><input id="pdf" type="file" accept="application/pdf" class="hidden"><p class="muted" id="fileinfo">Aucun fichier sélectionné.</p><div class="row"><button class="primary" onclick="demoAI('resume')">Résumer le passage</button><button class="secondary" onclick="demoAI('questions')">Créer des questions</button><button class="secondary" onclick="demoAI('illustration')">Proposer une illustration</button></div><div id="airesult" class="feedback hidden"></div></div>
+<div class="panel"><b>Fonctions IA en préparation</b><p class="muted">Cette version présente l'espace et le parcours d'utilisation. Pour analyser réellement les photos et PDF, générer des résumés personnalisés et créer des images, il faudra connecter un service IA sécurisé à un serveur. Aucune clé secrète ne doit être placée dans l'application.</p></div>
+</section>
+<section id="academy" class="hidden"><div class="row"><button class="secondary" onclick="show('home')">← Accueil</button><h2>Académie biblique</h2></div><div class="panel"><h3>Parcours d'étude</h3><div class="listitem"><b>Comprendre les évangiles</b><p class="muted">Découvrir la vie et les enseignements de Jésus.</p></div><div class="listitem"><b>Les grandes figures bibliques</b><p class="muted">Étudier leurs parcours, leurs choix et leurs leçons.</p></div><div class="listitem"><b>Les fondements de la foi chrétienne</b><p class="muted">Grâce, foi, repentance, pardon et espérance.</p></div></div></section>
+<section id="growth" class="hidden"><div class="row"><button class="secondary" onclick="show('home')">← Accueil</button><h2>Ma croissance spirituelle</h2></div><div class="panel"><h3>Méditation du jour</h3><p>« Ta parole est une lampe à mes pieds, et une lumière sur mon sentier. »</p><b>Psaume 119:105</b><p class="muted">Prends quelques instants pour lire le passage dans ta Bible, réfléchir à son sens et formuler une prière personnelle.</p><textarea id="journal" placeholder="Note ici ta réflexion personnelle…"></textarea><button class="primary" onclick="saveJournal()" style="margin-top:10px">Enregistrer ma réflexion</button><p class="muted" id="journalstatus"></p></div></section>
+<section id="community" class="hidden"><div class="row"><button class="secondary" onclick="show('home')">← Accueil</button><h2>Communauté</h2></div><div class="panel"><h3>Églises, groupes et tournois</h3><p class="muted">L'espace communautaire en ligne sera activé après la mise en place des comptes utilisateurs, des règles de modération et du serveur. Les classements locaux restent disponibles sur cet appareil.</p></div></section>
+<section id="certificates" class="hidden"><div class="row"><button class="secondary" onclick="show('home')">← Accueil</button><h2>Certificats de progression</h2></div>
+<div class="panel"><h3>Valide tes connaissances bibliques</h3><p class="muted">Choisis un niveau et passe une évaluation de 10 questions tirées au hasard. Il faut obtenir au moins 8 bonnes réponses sur 10 (80 %) pour réussir. Les certificats sont des attestations de progression délivrées par BIBLE CHALLENGE JÉSUS, pas des diplômes scolaires ou des qualifications officielles.</p><label class="label" for="certname">Nom et prénom à inscrire sur le certificat</label><input id="certname" maxlength="70" placeholder="Saisis ton nom et prénom"></div>
+<div id="certlevels" class="certgrid" style="margin-top:14px"></div>
+<div id="certquiz" class="panel hidden"><div class="row" style="justify-content:space-between"><b id="certtitle">Évaluation</b><span class="muted" id="certcount"></span></div><div class="progress" style="margin:12px 0"><span id="certbar"></span></div><div class="question" id="certquestion"></div><div id="certanswers"></div><div id="certfeedback" class="feedback hidden"></div><button class="primary hidden" id="certnext" onclick="nextCertQuestion()" style="margin-top:12px">Continuer</button></div>
+<div class="panel"><h3>Mes certificats obtenus</h3><div id="earnedcerts" class="muted">Aucun certificat obtenu pour le moment.</div></div>
+</section>
 </main>
-<footer>BIBLE CHALLENGE JÉSUS · Prototype de démonstration · 100 % gratuit</footer>
-<div class="modal" id="modal"><div class="box"><button class="close" onclick="closeModal()">Fermer ✕</button><div id="game"></div></div></div>
-<script>
-const bank={
- quiz:[
- {q:"Qui a construit l'arche selon le récit de la Genèse ?",o:["Moïse","Noé","Abraham","David"],a:1,e:"Noé a construit l'arche. Référence : Genèse 6–7.",d:0},
- {q:"Dans quelle ville Jésus est-il né ?",o:["Nazareth","Jérusalem","Bethléem","Capernaüm"],a:2,e:"Les récits de Matthieu et Luc situent la naissance de Jésus à Bethléem.",d:0},
- {q:"Qui a reçu les dix commandements ?",o:["Moïse","Josué","Élie","Samuel"],a:0,e:"Moïse a reçu les commandements au mont Sinaï. Référence : Exode 20.",d:0},
- {q:"Quel disciple a renié Jésus trois fois ?",o:["Jean","Pierre","André","Thomas"],a:1,e:"Pierre a renié Jésus trois fois avant le chant du coq.",d:1},
- {q:"Quel roi est connu pour sa sagesse ?",o:["Saül","David","Salomon","Ézéchias"],a:2,e:"Salomon a demandé à Dieu la sagesse. Référence : 1 Rois 3.",d:1},
- {q:"Quel est le dernier livre du Nouveau Testament ?",o:["Jude","Actes","Romains","Apocalypse"],a:3,e:"L'Apocalypse est le dernier livre du Nouveau Testament.",d:1},
- {q:"Qui a interprété les rêves du pharaon en Égypte ?",o:["Joseph","Daniel","Aaron","Gédéon"],a:0,e:"Joseph a interprété les rêves du pharaon. Référence : Genèse 41.",d:2},
- {q:"Quel prophète a défié les prophètes de Baal au mont Carmel ?",o:["Ésaïe","Élie","Élisée","Jérémie"],a:1,e:"Élie a défié les prophètes de Baal au mont Carmel. Référence : 1 Rois 18.",d:2}
- ],
- who:[
- {q:"J'ai affronté Goliath avec une fronde. Qui suis-je ?",o:["Salomon","Samson","David","Joseph"],a:2,e:"Il s'agit de David. Référence : 1 Samuel 17.",d:0},
- {q:"J'ai été avalé par un grand poisson après avoir fui ma mission. Qui suis-je ?",o:["Jonas","Job","Amos","Ésaïe"],a:0,e:"Il s'agit du prophète Jonas. Référence : Jonas 1–2.",d:1},
- {q:"J'ai guidé le peuple hébreu hors d'Égypte. Qui suis-je ?",o:["Josué","Moïse","Aaron","Caleb"],a:1,e:"Il s'agit de Moïse. Référence : Exode.",d:0},
- {q:"J'ai été jeté dans une fosse aux lions, mais Dieu m'a protégé. Qui suis-je ?",o:["Daniel","Élie","Néhémie","Étienne"],a:0,e:"Il s'agit de Daniel. Référence : Daniel 6.",d:2}
- ],
- verse:[
- {q:"Complète : « L'Éternel est mon berger : je ne manquerai de _____. » (Psaume 23:1)",o:["rien","force","joie","pain"],a:0,e:"Le mot attendu est « rien ». Référence : Psaume 23:1.",d:0},
- {q:"Complète : « Au commencement, Dieu créa les _____ et la terre. » (Genèse 1:1)",o:["mers","cieux","hommes","animaux"],a:1,e:"Le mot attendu est « cieux ». Référence : Genèse 1:1.",d:1},
- {q:"Complète : « Dieu est _____ » (1 Jean 4:8)",o:["lumière","amour","justice","puissance"],a:1,e:"Le mot attendu est « amour ». Référence : 1 Jean 4:8.",d:0}
- ],
- riddle:[
- {q:"Je suis un livre biblique composé de chants et de prières. Qui suis-je ?",o:["Proverbes","Psaumes","Lévitique","Ruth"],a:1,e:"Le livre des Psaumes rassemble des chants et des prières.",d:0},
- {q:"Je suis le premier homme selon le récit de la Genèse. Qui suis-je ?",o:["Noé","Abraham","Adam","Isaac"],a:2,e:"Il s'agit d'Adam. Référence : Genèse 2.",d:0},
- {q:"Je suis monté au ciel dans un char de feu selon le récit biblique. Qui suis-je ?",o:["Élie","Élisée","Énoch","Ésaïe"],a:0,e:"Il s'agit du prophète Élie. Référence : 2 Rois 2.",d:2}
- ]
-};
-let score=Number(localStorage.bcScore||0),success=Number(localStorage.bcSuccess||0),played=Number(localStorage.bcPlayed||0),current=null,answered=false;
-const diffMap={"Débutant":0,"Intermédiaire":1,"Avancé":2};
-document.getElementById('difficulty').value=localStorage.bcDifficulty||"Débutant";
-function save(){localStorage.bcScore=score;localStorage.bcSuccess=success;localStorage.bcPlayed=played;update();}
-function update(){document.getElementById('score').textContent=score;document.getElementById('success').textContent=success;document.getElementById('level').textContent=score>=100?"Expert":score>=50?"Confirmé":"Débutant";document.getElementById('progress').style.width=Math.min(100,score)+"%";document.getElementById('ranking').innerHTML=`<div class="leader"><span>⭐ Ton meilleur score</span><b>${score} pts</b></div><div class="leader"><span>✅ Bonnes réponses</span><b>${success}</b></div><div class="leader"><span>🎯 Questions jouées</span><b>${played}</b></div>`;}
-function saveDifficulty(){localStorage.bcDifficulty=document.getElementById('difficulty').value}
-function chooseQuestion(type){let d=diffMap[document.getElementById('difficulty').value];let pool=bank[type].filter(x=>x.d<=d);if(!pool.length)pool=bank[type];return pool[Math.floor(Math.random()*pool.length)]}
-function launch(type,title){current=chooseQuestion(type);answered=false;document.getElementById('game').innerHTML=`<span class="pill">${document.getElementById('difficulty').value}</span><h2 style="margin-top:12px">${title}</h2><p>${current.q}</p><div class="answers">${current.o.map((v,i)=>`<button class="answer" onclick="answer(${i})">${v}</button>`).join('')}</div><div class="feedback" id="feedback"></div><div class="row"><span class="muted">Bonne réponse = 10 points</span><button id="next" class="btn dark" style="display:none" onclick="nextQuestion('${type}','${title}')">Question suivante</button></div>`;document.getElementById('modal').style.display='flex'}
-function answer(i){if(answered)return;answered=true;played++;let f=document.getElementById('feedback');let buttons=document.querySelectorAll('.answer');buttons.forEach((b,n)=>{b.disabled=true;if(n===current.a)b.style.borderColor='#18734b'});if(i===current.a){score+=10;success++;f.style.color='#18734b';f.textContent='Bonne réponse ! +10 points. '+current.e}else{f.style.color='#a23b3b';f.textContent='Pas tout à fait. '+current.e}save();document.getElementById('next').style.display='inline-block'}
-function nextQuestion(type,title){launch(type,title)}
-function startQuiz(){launch('quiz','📖 Quiz biblique')}
-function startWho(){launch('who','🕵️ Qui suis-je ?')}
-function startVerse(){launch('verse','✍️ Complète le verset')}
-function startRiddle(){launch('riddle','💡 Énigme biblique')}
-function closeModal(){document.getElementById('modal').style.display='none'}
-function resetProgress(){if(confirm('Veux-tu vraiment remettre ton score à zéro sur cet appareil ?')){score=0;success=0;played=0;save()}}
-update();
-</script>
-<script>
-if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => {
-    navigator.serviceWorker.register('./service-worker.js').catch(() => {});
-  });
+<nav><button onclick="show('home')"><b>⌂</b>Accueil</button><button onclick="show('games')"><b>🎮</b>Jeux</button><button onclick="show('bibleia')"><b>🤖</b>Bible IA</button><button onclick="show('jesus')"><b>✝</b>Jésus</button><button onclick="show('growth')"><b>🙏</b>Ma foi</button></nav>
+<script src="questions.js"></script><script>
+const $=id=>document.getElementById(id);let pool=[],current=0,chosen=[],points=Number(localStorage.points||0),answered=Number(localStorage.answered||0),session=0;
+function show(id){document.querySelectorAll('main>section').forEach(s=>s.classList.add('hidden'));$(id).classList.remove('hidden');window.scrollTo(0,0)}
+function updateNetwork(){ $('network').textContent=navigator.onLine?'Connecté – fonctions en ligne disponibles':'Hors connexion – contenus enregistrés disponibles';}
+window.addEventListener('online',updateNetwork);window.addEventListener('offline',updateNetwork);updateNetwork();
+const themes=[...new Set(QUESTIONS.map(q=>q.theme))];themes.forEach(t=>{let o=document.createElement('option');o.textContent=t;o.value=t;$('theme').append(o)});
+$('bankCount').textContent=QUESTIONS.length+' questions disponibles dans cette première banque. La banque sera enrichie et vérifiée avant publication complète.';
+function stats(){$('score').textContent=points+' points';$('answered').textContent=answered+' réponses';$('progress').style.width=Math.min(100,answered/100*100)+'%'}stats();
+function startQuiz(){let t=$('theme').value,l=$('level').value;pool=QUESTIONS.filter(q=>(t==='Tous'||q.theme===t)&&(l==='Tous'||q.niveau===l));pool.sort(()=>Math.random()-.5);chosen=pool.slice(0,Math.min(10,pool.length));current=0;session=0;$('quiz').classList.remove('hidden');renderQuestion()}
+function renderQuestion(){let q=chosen[current];if(!q){$('qtext').textContent='Bravo ! Quiz terminé.';$('answers').innerHTML='';$('feedback').classList.add('hidden');$('next').classList.add('hidden');$('qcount').textContent='Résultat : '+session+' point(s) sur '+chosen.length;return}
+$('qcount').textContent='Question '+(current+1)+' / '+chosen.length;$('qtheme').textContent=q.theme+' • '+q.niveau;$('qtext').textContent=q.question;$('qscore').textContent='Score de cette partie : '+session;$('feedback').classList.add('hidden');$('next').classList.add('hidden');
+let opts=[q.reponse];let others=QUESTIONS.filter(x=>x.id!==q.id&&x.theme===q.theme).map(x=>x.reponse).filter(x=>x!==q.reponse);while(opts.length<4&&others.length){let x=others.splice(Math.floor(Math.random()*others.length),1)[0];if(!opts.includes(x))opts.push(x)}while(opts.length<4)opts.push(['La réponse n’est pas indiquée','Aucune de ces réponses','Toutes les réponses'][opts.length-1]);opts.sort(()=>Math.random()-.5);
+$('answers').innerHTML='';opts.forEach(a=>{let b=document.createElement('button');b.className='answer';b.textContent=a;b.onclick=()=>answer(b,a,q);$('answers').append(b)})}
+function answer(btn,a,q){document.querySelectorAll('.answer').forEach(b=>b.disabled=true);let ok=a===q.reponse;if(ok){btn.classList.add('good');session++;points++;}else{btn.classList.add('bad');document.querySelectorAll('.answer').forEach(b=>{if(b.textContent===q.reponse)b.classList.add('good')})}
+answered++;localStorage.points=points;localStorage.answered=answered;stats();$('feedback').classList.remove('hidden');$('feedback').innerHTML=(ok?'✅ Bonne réponse !':'ℹ️ Bonne réponse : <b>'+q.reponse+'</b>')+'<br><b>Référence :</b> '+q.reference+'<br>'+q.explication;$('qscore').textContent='Score de cette partie : '+session;$('next').classList.remove('hidden')}
+function nextQuestion(){current++;renderQuestion()}
+const journey=[['1. Qui est Jésus ?','Lire Matthieu 16:13-16 et Jean 1:1-14.','Découvrir les titres et l’identité de Jésus dans les évangiles.'],['2. Pourquoi Jésus est-il venu ?','Lire Luc 19:10 et Jean 3:16-17.','Réfléchir à l’amour de Dieu et à la mission de Jésus.'],['3. La grâce et le pardon','Lire Éphésiens 2:8-10 et 1 Jean 1:9.','Comprendre le pardon comme un don de Dieu.'],['4. La foi et la repentance','Lire Marc 1:14-15 et Actes 3:19.','Découvrir l’appel à croire et à se tourner vers Dieu.'],['5. Commencer une marche avec Jésus','Lire Jean 15:1-11 et Matthieu 6:5-13.','Découvrir la prière, la relation avec Dieu et la vie de disciple.']];
+$('journey').innerHTML=journey.map(x=>'<div class="listitem"><b>'+x[0]+'</b><p class="muted">'+x[1]+'</p><p>'+x[2]+'</p></div>').join('');
+function saveDecision(v){localStorage.decision=v;$('decision').textContent='Ton choix a été enregistré sur cet appareil : '+v+'. Prends le temps d’échanger avec une personne chrétienne de confiance si tu le souhaites.'}
+function demoAI(type){if(!navigator.onLine){$('airesult').classList.remove('hidden');$('airesult').textContent='Tu es hors connexion. Les outils IA nécessitent Internet pour traiter une nouvelle demande. Tu pourras réessayer dès que tu seras connecté.';return}
+let f=$('passage').value.trim();if(!f){$('airesult').classList.remove('hidden');$('airesult').textContent='Ajoute un passage ou importe un document. Dans cette version, le service IA n’est pas encore connecté.';return}
+$('airesult').classList.remove('hidden');$('airesult').textContent='Espace préparé : le passage est saisi. Le résumé, la génération de questions ou l’illustration seront activés après connexion du service IA sécurisé. Pour l’instant, aucune analyse automatique n’est prétendue.'}
+$('photo').onchange=e=>{$('fileinfo').textContent=e.target.files[0]?'Photo sélectionnée : '+e.target.files[0].name+' – traitement IA à connecter.':'Aucun fichier sélectionné.'};
+$('pdf').onchange=e=>{$('fileinfo').textContent=e.target.files[0]?'PDF sélectionné : '+e.target.files[0].name+' – traitement IA à connecter.':'Aucun fichier sélectionné.'};
+function saveJournal(){localStorage.journal=$('journal').value;$('journalstatus').textContent='Réflexion enregistrée sur cet appareil.'}
+$('journal').value=localStorage.journal||'';
+const CERT_LEVELS=[
+ {name:'Découverte biblique',level:'Débutant',icon:'🌱',desc:'Les premiers repères pour découvrir la Bible.'},
+ {name:'Connaissance biblique',level:'Intermédiaire',icon:'📘',desc:'Approfondir les récits et les enseignements bibliques.'},
+ {name:'Maîtrise biblique',level:'Avancé',icon:'🏅',desc:'Approfondir et relier les connaissances bibliques.'},
+ {name:'Excellence biblique',level:'Expert',icon:'👑',desc:'Une évaluation approfondie de connaissances expertes.'}
+];
+let certPool=[],certIndex=0,certCorrect=0,certCurrent=null,certLocked=false;
+function getEarned(){try{return JSON.parse(localStorage.bcjCertificates||'[]')}catch(e){return []}}
+function renderCertificates(){
+ const earned=getEarned();
+ $('certlevels').innerHTML=CERT_LEVELS.map((c,i)=>{const n=QUESTIONS.filter(q=>q.niveau===c.level).length;const ready=n>=10;const done=earned.some(x=>x.level===c.level);return `<div class="certcard"><div class="certbadge">${c.icon}</div><h3>${c.name}</h3><p>${c.desc}</p><div class="muted">${n} questions disponibles dans la banque</div><p>${done?'✅ Certificat déjà obtenu':ready?'Évaluation : 10 questions • réussite à 80 %':'Évaluation indisponible : banque à enrichir'}</p><button class="${ready?'primary':'secondary'}" ${ready?'':'disabled'} onclick="beginCertificate(${i})">${done?'Repasser l’évaluation':'Commencer l’évaluation'}</button></div>`}).join('');
+ $('earnedcerts').innerHTML=earned.length?earned.map(c=>`<div class="listitem"><b>🎓 ${c.name}</b><p class="muted">${c.level} • ${c.score}/10 • ${c.date} • ${c.code}</p><button class="secondary" onclick="printCertificate('${c.code}')">Voir / imprimer le certificat</button></div>`).join(''):'Aucun certificat obtenu pour le moment.';
 }
-</script>
-</body></html>
+function beginCertificate(i){
+ const name=$('certname').value.trim();if(name.length<3){alert('Saisis ton nom et prénom avant de commencer.');$('certname').focus();return}
+ const cfg=CERT_LEVELS[i];certPool=QUESTIONS.filter(q=>q.niveau===cfg.level).slice().sort(()=>Math.random()-.5).slice(0,10);if(certPool.length<10){alert('Cette évaluation sera ouverte lorsque la banque contiendra au moins 10 questions vérifiées pour ce niveau.');return}
+ certCurrent=cfg;certIndex=0;certCorrect=0;certLocked=false;$('certquiz').classList.remove('hidden');$('certtitle').textContent='Évaluation – '+cfg.name;renderCertQuestion();$('certquiz').scrollIntoView({behavior:'smooth'});
+}
+function renderCertQuestion(){const q=certPool[certIndex];$('certcount').textContent=`Question ${certIndex+1}/10`; $('certbar').style.width=(certIndex*10)+'%';$('certquestion').textContent=q.question;$('certfeedback').classList.add('hidden');$('certnext').classList.add('hidden');certLocked=false;
+ let opts=[q.reponse];let other=QUESTIONS.filter(x=>x.id!==q.id).map(x=>x.reponse).filter(x=>x!==q.reponse);while(opts.length<4&&other.length){let v=other.splice(Math.floor(Math.random()*other.length),1)[0];if(!opts.includes(v))opts.push(v)}opts.sort(()=>Math.random()-.5);$('certanswers').innerHTML='';opts.forEach(a=>{const b=document.createElement('button');b.className='answer';b.textContent=a;b.onclick=()=>answerCert(b,a,q);$('certanswers').append(b)})
+}
+function answerCert(btn,a,q){if(certLocked)return;certLocked=true;document.querySelectorAll('#certanswers .answer').forEach(b=>b.disabled=true);const ok=a===q.reponse;if(ok){certCorrect++;btn.classList.add('good')}else{btn.classList.add('bad');document.querySelectorAll('#certanswers .answer').forEach(b=>{if(b.textContent===q.reponse)b.classList.add('good')})}$('certfeedback').classList.remove('hidden');$('certfeedback').innerHTML=(ok?'✅ Bonne réponse.':'ℹ️ Réponse attendue : <b>'+q.reponse+'</b>.')+'<br><b>Référence :</b> '+q.reference+'<br>'+q.explication;$('certnext').classList.remove('hidden');$('certnext').textContent=certIndex===9?'Voir mon résultat':'Question suivante'}
+function nextCertQuestion(){if(certIndex<9){certIndex++;renderCertQuestion();return}finishCertificate()}
+function finishCertificate(){const score=certCorrect;const passed=score>=8;$('certbar').style.width='100%';$('certquestion').textContent=passed?'Félicitations ! Évaluation réussie.':'Évaluation terminée';$('certanswers').innerHTML='';$('certfeedback').classList.remove('hidden');$('certfeedback').innerHTML=`Résultat : <b>${score}/10 (${score*10} %)</b>.<br>${passed?'Tu as atteint le seuil de réussite de 80 %. Ton certificat est disponible ci-dessous.':'Le seuil requis est de 8/10. Tu peux réviser et repasser cette évaluation.'}`;$('certnext').classList.add('hidden');if(passed){const code='BCJ-'+new Date().getFullYear()+'-'+Math.random().toString(36).slice(2,8).toUpperCase();const c={name:$('certname').value.trim(),level:certCurrent.level,title:certCurrent.name,score,code,date:new Date().toLocaleDateString('fr-FR')};let all=getEarned().filter(x=>x.level!==c.level);all.push(c);localStorage.bcjCertificates=JSON.stringify(all);renderCertificates();$('certfeedback').innerHTML+=`<br><br><button class="primary" onclick="printCertificate('${code}')">🎓 Générer mon certificat PDF / imprimer</button>`}}
+function printCertificate(code){const c=getEarned().find(x=>x.code===code);if(!c)return;const w=window.open('','_blank');if(!w){alert('Autorise les fenêtres pop-up pour afficher le certificat.');return}w.document.write(`<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Certificat – BIBLE CHALLENGE JÉSUS</title><style>body{font-family:Georgia,serif;background:#f5f2e9;padding:28px;color:#182442}.cert{max-width:850px;margin:25px auto;background:white;border:12px double #c6a24c;padding:55px 35px;text-align:center;min-height:480px}.cross{font-size:42px;color:#c6a24c}.brand{font: bold 22px Arial;color:#182442;letter-spacing:2px}.eyebrow{color:#9b792e;letter-spacing:3px;font: bold 14px Arial;margin-top:35px}.title{font-size:38px;margin:15px 0;color:#182442}.name{font-size:32px;font-weight:bold;border-bottom:1px solid #c6a24c;display:inline-block;padding:8px 30px}.level{font-size:23px;color:#8b6b25;margin:20px}.text{font-size:17px;line-height:1.6}.meta{margin-top:35px;display:flex;justify-content:space-around;font:13px Arial}.code{margin-top:25px;font:12px Arial;color:#667085}.notice{font:11px Arial;color:#667085;margin-top:20px}@media print{body{background:white;padding:0}.cert{margin:0 auto;page-break-inside:avoid}}</style></head><body><div class="cert"><div class="cross">✝</div><div class="brand">BIBLE CHALLENGE JÉSUS</div><div class="eyebrow">CERTIFICAT DE PROGRESSION BIBLIQUE</div><div class="title">Attestation de réussite</div><p class="text">Nous attestons que</p><div class="name">${escapeCert(c.name)}</div><p class="text">a réussi l’évaluation du niveau</p><div class="level">${escapeCert(c.title)}</div><p class="text">avec un résultat de <b>${c.score}/10 (${c.score*10} %)</b>.<br>Cette attestation reconnaît sa progression dans l’apprentissage des connaissances bibliques.</p><div class="meta"><span>Date : <b>${c.date}</b></span><span>Plateforme : <b>BIBLE CHALLENGE JÉSUS</b></span></div><div class="code">Numéro de vérification : ${c.code}</div><div class="notice">Attestation de progression délivrée par la plateforme. Ne constitue pas un diplôme scolaire ni une qualification officiellement reconnue.</div></div><script>window.onload=()=>setTimeout(()=>window.print(),350)<\/script></body></html>`);w.document.close()}
+function escapeCert(v){return String(v).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]))}
+renderCertificates();
+if('serviceWorker' in navigator && location.protocol.startsWith('http'))navigator.serviceWorker.register('./service-worker.js').catch(()=>{});
+</script></body></html>

@@ -1,26 +1,17 @@
-BIBLE CHALLENGE JÉSUS — paquet PWA de démonstration
+BIBLE CHALLENGE JÉSUS – VERSION 2 (BASE DE TRAVAIL)
 
-CONTENU
-- index.html : application web
-- manifest.webmanifest : informations d'installation
-- service-worker.js : mise en cache pour une utilisation hors connexion
-- icon.svg : icône de démonstration
+Contenu :
+- Interface mobile responsive
+- Première banque de questions avec références et explications
+- Filtres par thème et niveau
+- Quiz à choix multiples et progression locale
+- Parcours « À la rencontre de Jésus »
+- Espaces Bible IA, Académie, croissance spirituelle et communauté
+- PWA avec cache hors connexion
 
-IMPORTANT
-Ce paquet est une première version installable comme application Web (PWA).
-Pour que Chrome propose l'installation et que le mode hors connexion fonctionne,
-les fichiers doivent être publiés sur un hébergement HTTPS. Ouvrir index.html
-directement depuis le téléphone ne suffit généralement pas pour installer la PWA.
-
-INSTALLATION APRÈS MISE EN LIGNE
-1. Ouvrir l'adresse HTTPS de l'application dans Google Chrome sur Android.
-2. Attendre le premier chargement complet.
-3. Ouvrir le menu ⋮ de Chrome.
-4. Choisir « Installer l'application » ou « Ajouter à l'écran d'accueil ».
-5. Lancer l'icône depuis l'écran d'accueil.
-
-LIMITES DE CETTE VERSION
-- Les scores sont enregistrés localement sur l'appareil.
-- Les duels, comptes utilisateurs, synchronisation multi-appareils et tournois
-  entre églises ne sont pas encore connectés à un serveur.
-- Cette version n'est pas encore un fichier APK Android natif.
+IMPORTANT :
+Cette version est une base de travail installable comme application web (PWA) après publication HTTPS.
+Les services IA (analyse réelle de photo/PDF, résumés générés et création d'illustrations), comptes, duels, tournois et synchronisation multi-appareils ne sont pas encore connectés. Ils nécessitent un serveur et des services sécurisés.
+La banque de questions est une première base éditoriale : elle doit être relue et enrichie avant diffusion publique.
+Ne jamais placer de clé API secrète dans les fichiers du navigateur.
+Pour mise à jour GitHub : remplacer les anciens fichiers par ceux de cette archive à la racine du dépôt.
