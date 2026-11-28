@@ -1,0 +1,18 @@
+CORRECTIF DU LOGO — BIBLE CHALLENGE JÉSUS
+
+Ce correctif remplace les fichiers de présentation et de cache afin que le logo PNG fourni soit chargé depuis la racine du site et que l'ancien cache PWA soit abandonné.
+
+À téléverser à la RACINE du dépôt GitHub (pas dans un sous-dossier) :
+- index.html
+- service-worker.js
+- logo-bible-challenge-jesus.png
+- icon.svg
+- icon-192.png
+- icon-512.png
+- apple-touch-icon.png
+- manifest.webmanifest
+
+Sur GitHub, choisir Add file > Upload files, déposer ces fichiers, puis Commit changes.
+Attendre la fin de GitHub Actions. Sur Android, fermer l'ancienne application installée et ouvrir le site dans Chrome. Si l'ancien logo persiste, ouvrir le site dans un onglet privé pour vérifier la version publiée. Ne pas supprimer les autres fichiers du dépôt : questions.js et les autres ressources restent en place.
+
+Ce correctif ne modifie pas la banque de questions ni les autres fonctionnalités.
