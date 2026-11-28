@@ -1,11 +1,36 @@
-BIBLE CHALLENGE JÉSUS – VERSION 4 AVEC SIGNATURE
+BIBLE CHALLENGE JÉSUS — VERSION 7 (BANQUE EXPERT RENFORCÉE)
 
-Cette archive conserve les fonctionnalités de la version 4 et intègre la signature manuscrite du fondateur sur les certificats.
+CONTENU
+- Application web progressive (PWA) : index.html, manifest.webmanifest, service-worker.js.
+- Banque : 114 questions au total, dont 42 questions classées Expert.
+- Quatre niveaux sélectionnables : Débutant, Intermédiaire, Avancé et Expert.
+- Évaluation de certificat : 10 questions aléatoires du niveau choisi ; réussite à partir de 8/10.
+- Certificat A4 paysage imprimable, avec la signature fournie et l'identité du fondateur.
+- Logo et icônes de l'application.
 
-CERTIFICAT : format A4 paysage (297 × 210 mm), décor ivoire et or, verset 1 Timothée 4:12, encouragement, nom du participant, niveau, résultat, date et numéro unique. La signature manuscrite de GONZIE KEPLOUABE ALEXIS est intégrée au bas du certificat.
+IMPORTANT — TRANSPARENCE
+Cette version renforce réellement le niveau Expert, mais elle ne contient PAS encore les 5 000 questions demandées. La banque compte exactement 114 questions à ce stade, dont 42 Expert. L'objectif des 5 000 demeure un objectif de développement, et non un nombre déjà atteint. Les questions Expert ajoutées couvrent notamment l'exégèse, la théologie biblique, le prophétisme, l'histoire et les genres littéraires. Les questions portant sur des débats d'interprétation doivent être enrichies avec une présentation des différentes traditions chrétiennes.
 
-Mise à jour GitHub : téléverser les fichiers de cette archive à la racine du dépôt, en remplaçant les fichiers portant le même nom. Ajouter également signature-fondateur.png. Vérifier que tous les fichiers sont à la racine, puis attendre la réussite de GitHub Pages et actualiser l'application. Le nom du fichier doit rester exactement signature-fondateur.png.
+Les questions à choix multiples sont générées à partir des réponses de la banque. Selon le thème et le stock de réponses disponibles, certains distracteurs peuvent être moins pertinents ; la banque devra être enrichie pour obtenir partout des distracteurs de niveau concours. Le niveau Expert est maintenant sélectionnable et son évaluation est activée puisque plus de dix questions y sont disponibles.
 
-Le certificat est une attestation de progression délivrée par la plateforme BIBLE CHALLENGE JÉSUS ; il ne constitue pas un diplôme scolaire ni une qualification officiellement reconnue.
+FONCTIONS QUI RESTENT LIMITÉES
+- Bible IA : guide de réponses préparées hors ligne, pas une IA générative.
+- Analyse automatique de photos/PDF et génération d'illustrations : non activées ; nécessitent un service IA sécurisé.
+- Bible Louis Segond 1910 : le texte est téléchargé depuis un service externe à la première connexion puis stocké localement. Il faut une connexion pour le premier téléchargement.
+- Progression, notes, favoris et certificats : conservés sur l'appareil (pas de synchronisation entre appareils).
+- Numéro de certificat généré localement ; aucune vérification publique en ligne.
 
-CORRECTION TECHNIQUE V4.1 : cache du Service Worker renouvelé et signature intégrée directement dans le document d'impression. Cela évite que l'image de signature soit absente dans la fenêtre du certificat.
+INSTALLATION GITHUB PAGES
+1. Décompresser l'archive.
+2. Ouvrir le dossier bcj_v7.
+3. Remplacer à la racine du dépôt GitHub les anciens fichiers par TOUS les fichiers du dossier bcj_v7 (pas le dossier lui-même).
+4. Attendre la fin de GitHub Actions.
+5. Ouvrir le site et actualiser. Le Service Worker utilise un nouveau nom de cache pour éviter de conserver l'ancienne version.
+
+VALIDATIONS TECHNIQUES EFFECTUÉES
+- Syntaxe de questions.js vérifiée avec Node.js.
+- Syntaxe du JavaScript intégré à index.html vérifiée avec Node.js.
+- Identifiants de questions uniques vérifiés.
+- Présence des fichiers locaux référencés par la PWA vérifiée.
+
+Ces vérifications ne remplacent pas un essai complet sur chaque navigateur Android. Après déploiement, tester le quiz Expert et l'impression du certificat sur le téléphone.

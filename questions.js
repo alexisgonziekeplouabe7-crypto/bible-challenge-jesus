@@ -646,5 +646,383 @@ const QUESTIONS = [
     "reponse": "Quarante jours et quarante nuits",
     "reference": "Matthieu 4:1-2",
     "explication": "Jésus fut tenté dans le désert après son jeûne."
+  },
+  {
+    "id": 73,
+    "theme": "Théologie biblique",
+    "niveau": "Expert",
+    "question": "Dans Romains 4, quel exemple Paul mobilise-t-il pour montrer que la justice est comptée à quelqu’un par la foi, avant la circoncision ?",
+    "reponse": "Abraham",
+    "reference": "Romains 4:1-12",
+    "explication": "Paul rappelle qu’Abraham crut Dieu et que cela lui fut imputé à justice ; la circoncision vient ensuite comme signe et sceau."
+  },
+  {
+    "id": 74,
+    "theme": "Théologie biblique",
+    "niveau": "Expert",
+    "question": "Dans Galates 3:16, comment Paul interprète-t-il la formulation de la promesse faite à Abraham ?",
+    "reponse": "La promesse vise sa descendance, identifiée par Paul au Christ",
+    "reference": "Galates 3:16",
+    "explication": "Paul développe une lecture christologique de la « postérité » promise. Il s’agit de son argument dans cette épître."
+  },
+  {
+    "id": 75,
+    "theme": "Exégèse du Nouveau Testament",
+    "niveau": "Expert",
+    "question": "Selon Hébreux 7, de quelle figure de la Genèse le Christ est-il rapproché pour expliquer son sacerdoce ?",
+    "reponse": "Melchisédek",
+    "reference": "Hébreux 7:1-17 ; Genèse 14:18-20",
+    "explication": "L’auteur d’Hébreux reprend Melchisédek, roi de Salem et prêtre du Dieu Très-Haut, pour exposer un sacerdoce distinct de la lignée lévitique."
+  },
+  {
+    "id": 76,
+    "theme": "Exégèse du Nouveau Testament",
+    "niveau": "Expert",
+    "question": "Dans Hébreux 8:5, à quoi le sanctuaire terrestre et son service sont-ils présentés comme correspondant ?",
+    "reponse": "À une image et une ombre des réalités célestes",
+    "reference": "Hébreux 8:1-5",
+    "explication": "Le texte présente le service terrestre comme copie et ombre des réalités célestes, en faisant référence à l’avertissement adressé à Moïse."
+  },
+  {
+    "id": 77,
+    "theme": "Littérature biblique",
+    "niveau": "Expert",
+    "question": "Quel livre de l’Ancien Testament présente une série de dialogues poétiques entre Job et ses amis avant les discours de Dieu ?",
+    "reponse": "Job",
+    "reference": "Job 3–41",
+    "explication": "Après le prologue narratif, le livre développe de longs dialogues poétiques, puis les discours d’Élihu et les interventions divines."
+  },
+  {
+    "id": 78,
+    "theme": "Prophétisme",
+    "niveau": "Expert",
+    "question": "Dans Ésaïe 6, quel élément symbolique touche les lèvres du prophète avant sa mission ?",
+    "reponse": "Un charbon ardent pris sur l’autel",
+    "reference": "Ésaïe 6:5-8",
+    "explication": "Un séraphin prend avec des pincettes un charbon ardent sur l’autel et touche les lèvres d’Ésaïe ; le texte associe ce geste à la purification."
+  },
+  {
+    "id": 79,
+    "theme": "Prophétisme",
+    "niveau": "Expert",
+    "question": "Dans Jérémie 1, quel signe accompagne l’appel du prophète et exprime la mise en œuvre de la parole divine ?",
+    "reponse": "Une branche d’amandier",
+    "reference": "Jérémie 1:11-12",
+    "explication": "Le jeu de mots hébreu entre amandier et veiller souligne que Dieu veille sur sa parole pour l’accomplir."
+  },
+  {
+    "id": 80,
+    "theme": "Histoire biblique",
+    "niveau": "Expert",
+    "question": "Selon 2 Rois 22, quel livre est retrouvé dans le temple sous le règne de Josias ?",
+    "reponse": "Le livre de la loi",
+    "reference": "2 Rois 22:8-13",
+    "explication": "Hilkija, le souverain sacrificateur, annonce avoir trouvé le livre de la loi dans la maison de l’Éternel."
+  },
+  {
+    "id": 81,
+    "theme": "Histoire biblique",
+    "niveau": "Expert",
+    "question": "Quel roi de Juda entreprend une réforme après avoir entendu la lecture du livre retrouvé dans le temple ?",
+    "reponse": "Josias",
+    "reference": "2 Rois 22:11-20 ; 23:1-25",
+    "explication": "Josias déchire ses vêtements, consulte la prophétesse Hulda et engage ensuite une réforme religieuse."
+  },
+  {
+    "id": 82,
+    "theme": "Littérature biblique",
+    "niveau": "Expert",
+    "question": "Quel psaume est explicitement présenté comme un enseignement de Moïse, homme de Dieu, dans son titre ?",
+    "reponse": "Le Psaume 90",
+    "reference": "Psaume 90, titre",
+    "explication": "Le titre du psaume l’attribue à Moïse. Cette attribution relève de l’indication textuelle du titre."
+  },
+  {
+    "id": 83,
+    "theme": "Exégèse du Nouveau Testament",
+    "niveau": "Expert",
+    "question": "Dans 1 Corinthiens 15, quel argument Paul développe-t-il contre ceux qui disent qu’il n’y a pas de résurrection des morts ?",
+    "reponse": "La résurrection du Christ est le fondement de l’espérance et de la résurrection des croyants",
+    "reference": "1 Corinthiens 15:12-23",
+    "explication": "Paul raisonne à partir de la résurrection du Christ : si les morts ne ressuscitent pas, le Christ non plus ; or il affirme que Christ est ressuscité, prémices de ceux qui sont morts."
+  },
+  {
+    "id": 84,
+    "theme": "Théologie biblique",
+    "niveau": "Expert",
+    "question": "Dans Éphésiens 2:8-10, comment le texte articule-t-il grâce, foi et œuvres ?",
+    "reponse": "Le salut est par grâce au moyen de la foi ; les croyants sont créés en Christ pour de bonnes œuvres",
+    "reference": "Éphésiens 2:8-10",
+    "explication": "Le passage exclut que le salut soit une œuvre dont on pourrait se glorifier, tout en affirmant que les bonnes œuvres font partie de la vocation du croyant."
+  },
+  {
+    "id": 85,
+    "theme": "Exégèse du Nouveau Testament",
+    "niveau": "Expert",
+    "question": "Dans Jacques 2:21-24, quel épisode de la vie d’Abraham Jacques cite-t-il pour discuter de la foi et des œuvres ?",
+    "reponse": "L’offrande d’Isaac",
+    "reference": "Jacques 2:21-24 ; Genèse 22:1-18",
+    "explication": "Jacques cite l’épisode du sacrifice d’Isaac pour montrer que la foi d’Abraham agissait avec ses œuvres et fut rendue parfaite par elles."
+  },
+  {
+    "id": 86,
+    "theme": "Théologie biblique",
+    "niveau": "Expert",
+    "question": "Dans Romains 5:12-21, quelles deux figures Paul met-il en parallèle pour expliquer les conséquences de la désobéissance et de l’obéissance ?",
+    "reponse": "Adam et Jésus-Christ",
+    "reference": "Romains 5:12-21",
+    "explication": "Paul oppose la désobéissance d’un seul homme et l’obéissance d’un seul, en développant le contraste entre condamnation et justification."
+  },
+  {
+    "id": 87,
+    "theme": "Exégèse du Nouveau Testament",
+    "niveau": "Expert",
+    "question": "Dans Jean 1:14, quelle expression décrit l’entrée du Logos dans la condition humaine ?",
+    "reponse": "La Parole a été faite chair",
+    "reference": "Jean 1:1-14",
+    "explication": "Le prologue de Jean affirme que le Logos, déjà présenté comme étant auprès de Dieu et étant Dieu, est devenu chair et a habité parmi les humains."
+  },
+  {
+    "id": 88,
+    "theme": "Littérature biblique",
+    "niveau": "Expert",
+    "question": "Quel évangile commence par une généalogie qui remonte jusqu’à Abraham ?",
+    "reponse": "Matthieu",
+    "reference": "Matthieu 1:1-17",
+    "explication": "La généalogie de Matthieu ouvre l’évangile en présentant Jésus comme fils de David et fils d’Abraham."
+  },
+  {
+    "id": 89,
+    "theme": "Littérature biblique",
+    "niveau": "Expert",
+    "question": "Quel évangile organise sa généalogie de Jésus en remontant jusqu’à Adam ?",
+    "reponse": "Luc",
+    "reference": "Luc 3:23-38",
+    "explication": "La généalogie lucanienne remonte au-delà d’Abraham jusqu’à Adam, « fils de Dieu »."
+  },
+  {
+    "id": 90,
+    "theme": "Exégèse du Nouveau Testament",
+    "niveau": "Expert",
+    "question": "Dans Marc 13, quel avertissement Jésus donne-t-il concernant la date de ce jour ou de cette heure ?",
+    "reponse": "Personne ne connaît le jour ni l’heure, sauf le Père",
+    "reference": "Marc 13:32-37",
+    "explication": "Le discours appelle à la vigilance et précise que le moment n’est connu ni des anges ni du Fils, mais du Père."
+  },
+  {
+    "id": 91,
+    "theme": "Apocalypse",
+    "niveau": "Expert",
+    "question": "Dans Apocalypse 1:12-20, que représentent les sept chandeliers d’or selon l’explication donnée dans la vision ?",
+    "reponse": "Les sept Églises",
+    "reference": "Apocalypse 1:12-20",
+    "explication": "Le texte interprète explicitement les sept chandeliers comme les sept Églises ; les étoiles sont les anges des Églises."
+  },
+  {
+    "id": 92,
+    "theme": "Apocalypse",
+    "niveau": "Expert",
+    "question": "Dans les lettres d’Apocalypse 2–3, quelle Église est décrite comme ayant abandonné son premier amour ?",
+    "reponse": "Éphèse",
+    "reference": "Apocalypse 2:1-7",
+    "explication": "Le reproche adressé à Éphèse concerne l’abandon de son premier amour, malgré plusieurs qualités reconnues à cette communauté."
+  },
+  {
+    "id": 93,
+    "theme": "Apocalypse",
+    "niveau": "Expert",
+    "question": "Quelle Église d’Apocalypse 3 est décrite comme ni froide ni bouillante ?",
+    "reponse": "Laodicée",
+    "reference": "Apocalypse 3:14-22",
+    "explication": "La lettre à Laodicée utilise l’image de la tiédeur et appelle la communauté à la repentance."
+  },
+  {
+    "id": 94,
+    "theme": "Pentateuque",
+    "niveau": "Expert",
+    "question": "Dans Lévitique 16, quel rôle le bouc vivant joue-t-il lors du rituel du Jour des expiations ?",
+    "reponse": "Il porte symboliquement les iniquités du peuple vers un lieu désert",
+    "reference": "Lévitique 16:20-22",
+    "explication": "Aaron confesse les fautes d’Israël sur le bouc vivant, qui est ensuite envoyé au désert par un homme désigné."
+  },
+  {
+    "id": 95,
+    "theme": "Pentateuque",
+    "niveau": "Expert",
+    "question": "Dans Exode 3:14, quelle formule Dieu donne-t-il à Moïse lorsqu’il lui demande son nom ?",
+    "reponse": "Je suis celui qui suis",
+    "reference": "Exode 3:13-15",
+    "explication": "La réponse divine est souvent rendue par « Je suis celui qui suis » ; le passage relie cette révélation au nom YHWH."
+  },
+  {
+    "id": 96,
+    "theme": "Histoire biblique",
+    "niveau": "Expert",
+    "question": "Quel gouverneur perse autorise le retour et la reconstruction du temple dans le livre d’Esdras ?",
+    "reponse": "Cyrus",
+    "reference": "Esdras 1:1-4",
+    "explication": "Le livre présente le décret de Cyrus comme l’ouverture du retour et de la reconstruction de la maison de Dieu à Jérusalem."
+  },
+  {
+    "id": 97,
+    "theme": "Histoire biblique",
+    "niveau": "Expert",
+    "question": "Dans Néhémie 2, quelle fonction Néhémie occupe-t-il à la cour du roi avant sa mission à Jérusalem ?",
+    "reponse": "Échanson du roi",
+    "reference": "Néhémie 1:11 ; 2:1-8",
+    "explication": "Néhémie précise qu’il était échanson du roi Artaxerxès lorsqu’il obtint l’autorisation de se rendre à Jérusalem."
+  },
+  {
+    "id": 98,
+    "theme": "Prophétisme",
+    "niveau": "Expert",
+    "question": "Dans Osée 1–3, quelle dimension symbolique est donnée au mariage du prophète ?",
+    "reponse": "Il devient un signe de la relation entre Dieu et Israël infidèle",
+    "reference": "Osée 1:2 ; 2:1-25 ; 3:1-5",
+    "explication": "La vie conjugale d’Osée sert de signe prophétique pour évoquer l’infidélité d’Israël et l’amour persistant de Dieu."
+  },
+  {
+    "id": 99,
+    "theme": "Prophétisme",
+    "niveau": "Expert",
+    "question": "Dans Ézéchiel 37, que symbolise la vision de la vallée des ossements desséchés selon l’explication du chapitre ?",
+    "reponse": "La maison d’Israël et son espérance de restauration",
+    "reference": "Ézéchiel 37:1-14",
+    "explication": "Dieu identifie les ossements à toute la maison d’Israël et annonce qu’il ouvrira les tombeaux et ramènera son peuple."
+  },
+  {
+    "id": 100,
+    "theme": "Théologie biblique",
+    "niveau": "Expert",
+    "question": "Dans Philippiens 2:6-11, quel mouvement décrit l’hymne concernant le Christ ?",
+    "reponse": "Abaissement volontaire jusqu’à la mort, puis exaltation par Dieu",
+    "reference": "Philippiens 2:5-11",
+    "explication": "Le passage décrit l’abaissement du Christ, son obéissance jusqu’à la mort de la croix, puis son exaltation et la confession de sa seigneurie."
+  },
+  {
+    "id": 101,
+    "theme": "Exégèse du Nouveau Testament",
+    "niveau": "Expert",
+    "question": "Dans Actes 15, quelle question principale est débattue au sujet des croyants issus des nations ?",
+    "reponse": "Doivent-ils être circoncis et observer la loi de Moïse pour être sauvés ?",
+    "reference": "Actes 15:1-29",
+    "explication": "Le concile de Jérusalem examine les exigences imposées aux non-Juifs convertis et formule une réponse commune."
+  },
+  {
+    "id": 102,
+    "theme": "Théologie biblique",
+    "niveau": "Expert",
+    "question": "Dans 1 Corinthiens 12, quelle image Paul utilise-t-il pour expliquer l’unité et la diversité des membres de l’Église ?",
+    "reponse": "Le corps composé de plusieurs membres",
+    "reference": "1 Corinthiens 12:12-27",
+    "explication": "Paul compare la communauté au corps : les membres sont différents, mais appartiennent à un seul corps et ont besoin les uns des autres."
+  },
+  {
+    "id": 103,
+    "theme": "Exégèse du Nouveau Testament",
+    "niveau": "Expert",
+    "question": "Dans Galates 5:22-23, comment Paul nomme-t-il l’ensemble des qualités qui suivent sa discussion sur la marche par l’Esprit ?",
+    "reponse": "Le fruit de l’Esprit",
+    "reference": "Galates 5:16-25",
+    "explication": "Paul oppose les œuvres de la chair au fruit de l’Esprit, qu’il décrit par une série de qualités."
+  },
+  {
+    "id": 104,
+    "theme": "Littérature biblique",
+    "niveau": "Expert",
+    "question": "Quel livre biblique est structuré autour de cinq grands discours de Jésus et se termine par le mandat de faire des disciples de toutes les nations ?",
+    "reponse": "Matthieu",
+    "reference": "Matthieu 5–7 ; 10 ; 13 ; 18 ; 24–25 ; 28:16-20",
+    "explication": "Matthieu est souvent étudié comme organisé autour de cinq grands discours ; son dernier chapitre rapporte la mission confiée aux disciples."
+  },
+  {
+    "id": 105,
+    "theme": "Exégèse du Nouveau Testament",
+    "niveau": "Expert",
+    "question": "Dans Luc 4:16-21, quel passage d’Ésaïe Jésus lit-il dans la synagogue de Nazareth pour présenter sa mission ?",
+    "reponse": "Le passage sur l’Esprit du Seigneur qui oint pour annoncer une bonne nouvelle aux pauvres",
+    "reference": "Luc 4:16-21 ; Ésaïe 61:1-2",
+    "explication": "Jésus lit un passage d’Ésaïe qui évoque l’onction, la bonne nouvelle, la libération et l’année favorable du Seigneur."
+  },
+  {
+    "id": 106,
+    "theme": "Prophétisme",
+    "niveau": "Expert",
+    "question": "Dans Daniel 7, quelle figure reçoit la domination, la gloire et le règne dans la vision ?",
+    "reponse": "Quelqu’un semblable à un fils d’homme",
+    "reference": "Daniel 7:13-14",
+    "explication": "La vision présente une figure « comme un fils d’homme » venant avec les nuées et recevant une domination éternelle."
+  },
+  {
+    "id": 107,
+    "theme": "Prophétisme",
+    "niveau": "Expert",
+    "question": "Dans Michée 5:1 (selon certaines numérotations 5:2), quelle localité est associée au dirigeant attendu pour Israël ?",
+    "reponse": "Bethléhem Éphrata",
+    "reference": "Michée 5:1-4",
+    "explication": "Le texte associe Bethléhem Éphrata à la venue d’un dirigeant dont les origines remontent aux temps anciens."
+  },
+  {
+    "id": 108,
+    "theme": "Exégèse du Nouveau Testament",
+    "niveau": "Expert",
+    "question": "Dans Jean 20:30-31, quel objectif l’évangéliste donne-t-il aux signes rapportés dans son livre ?",
+    "reponse": "Amener les lecteurs à croire que Jésus est le Christ, le Fils de Dieu, et à avoir la vie en son nom",
+    "reference": "Jean 20:30-31",
+    "explication": "La conclusion explicite de cette section indique la finalité théologique et spirituelle du choix des signes rapportés."
+  },
+  {
+    "id": 109,
+    "theme": "Théologie biblique",
+    "niveau": "Expert",
+    "question": "Dans 2 Corinthiens 5:18-20, quel ministère Dieu confie-t-il aux croyants en lien avec la réconciliation ?",
+    "reponse": "Le ministère de la réconciliation",
+    "reference": "2 Corinthiens 5:18-20",
+    "explication": "Paul présente Dieu comme l’auteur de la réconciliation en Christ et décrit les apôtres comme ambassadeurs chargés de transmettre cet appel."
+  },
+  {
+    "id": 110,
+    "theme": "Exégèse du Nouveau Testament",
+    "niveau": "Expert",
+    "question": "Dans 1 Pierre 2:9, quelles images identitaires sont appliquées à la communauté des croyants ?",
+    "reponse": "Race élue, sacerdoce royal, nation sainte et peuple acquis",
+    "reference": "1 Pierre 2:9-10",
+    "explication": "Pierre reprend le vocabulaire de l’identité d’Israël dans l’Ancien Testament pour décrire la vocation du peuple de Dieu en Christ."
+  },
+  {
+    "id": 111,
+    "theme": "Littérature biblique",
+    "niveau": "Expert",
+    "question": "Quel livre du Nouveau Testament est une lettre personnelle adressée à Philémon au sujet d’Onésime ?",
+    "reponse": "Philémon",
+    "reference": "Philémon 1:1-25",
+    "explication": "La lettre traite de la relation entre Philémon et Onésime et appelle à accueillir ce dernier comme un frère."
+  },
+  {
+    "id": 112,
+    "theme": "Exégèse du Nouveau Testament",
+    "niveau": "Expert",
+    "question": "Dans Hébreux 11, comment l’auteur présente-t-il la foi au début de son développement ?",
+    "reponse": "Comme une ferme assurance des choses qu’on espère et une démonstration de celles qu’on ne voit pas",
+    "reference": "Hébreux 11:1",
+    "explication": "Cette formulation ouvre le chapitre consacré aux exemples de foi dans l’histoire biblique."
+  },
+  {
+    "id": 113,
+    "theme": "Théologie biblique",
+    "niveau": "Expert",
+    "question": "Dans Jean 15, quelle image Jésus utilise-t-il pour décrire la dépendance des disciples envers lui ?",
+    "reponse": "Le cep et les sarments",
+    "reference": "Jean 15:1-8",
+    "explication": "Jésus se présente comme le vrai cep et ses disciples comme les sarments ; le fruit dépend de leur demeure en lui."
+  },
+  {
+    "id": 114,
+    "theme": "Exégèse du Nouveau Testament",
+    "niveau": "Expert",
+    "question": "Dans Romains 6:1-4, à quoi Paul rattache-t-il le baptême des croyants dans son argument sur la vie nouvelle ?",
+    "reponse": "À la participation à la mort et à la résurrection du Christ",
+    "reference": "Romains 6:1-4",
+    "explication": "Paul décrit le baptême comme une identification à la mort du Christ, afin de marcher en nouveauté de vie."
   }
 ];
