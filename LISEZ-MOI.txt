@@ -7,3 +7,5 @@ CERTIFICAT : format A4 paysage (297 × 210 mm), décor ivoire et or, verset 1 Ti
 Mise à jour GitHub : téléverser les fichiers de cette archive à la racine du dépôt, en remplaçant les fichiers portant le même nom. Ajouter également signature-fondateur.png. Vérifier que tous les fichiers sont à la racine, puis attendre la réussite de GitHub Pages et actualiser l'application. Le nom du fichier doit rester exactement signature-fondateur.png.
 
 Le certificat est une attestation de progression délivrée par la plateforme BIBLE CHALLENGE JÉSUS ; il ne constitue pas un diplôme scolaire ni une qualification officiellement reconnue.
+
+CORRECTION TECHNIQUE V4.1 : cache du Service Worker renouvelé et signature intégrée directement dans le document d'impression. Cela évite que l'image de signature soit absente dans la fenêtre du certificat.
